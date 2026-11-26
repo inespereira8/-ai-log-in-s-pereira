@@ -6,35 +6,17 @@ Introdução aos ambientes virtuais e interfaces Web · Mestrado em Curadoria e 
 
 ## About us
 
-- **Name(s) and student number(s):**
-- **GitHub username(s):**
-- **Project title:**
-- **Institution or archive whose interface we are working on:**
-- **Link to our design file (e.g.Figma, Penpot or Canva), view access for the instructor:**
+- **Name(s) and student number(s):** Inês Pereira nº2026104182
+- **GitHub username(s):** inespereira8
+- **Project title:** Visita Virtual ao Museu do Cadaval 
+- **Institution or archive whose interface we are working on:** 
+- **Link to our design file (e.g.Figma, Penpot or Canva), view access for the instructor:** https://design.penpot.app/?screen=workspace&team-id=aedf1ab4-ae6f-804f-8008-e6900004a34b&file-id=2f1be954-9d1b-812a-8008-e6901e4ee9c7&page-id=2f1be954-9d1b-812a-8008-e6901e4ee9c8
 
 ## Use of AI
 
-- **Did we use AI in this project?** Yes / No
-- **Tools used:** IAedu (name the models) / other tools authorised by the instructor (name them and the date of authorisation)
-
-If you did not use AI, write "We did not use generative AI in this project." and you are done with this file until the final reflection.
-
-## Where to find our log
-
-| Phase | File |
-| --- | --- |
-| 1. Description: current interface, new functionality, data requirements | [ai-log/01-description.md](ai-log/01-description.md) |
-| 2. Sketching and peer evaluation | [ai-log/02-sketching.md](ai-log/02-sketching.md) |
-| 3. Prototyping | [ai-log/03-prototyping.md](ai-log/03-prototyping.md) |
-| 4. User evaluation | [ai-log/04-evaluation.md](ai-log/04-evaluation.md) |
-| Screenshots of AI conversations | [screenshots/](screenshots/) |
-
-## Rules (summary)
-
-- Only the tools at [iaedu.pt](https://iaedu.pt/) may be used, unless the instructor authorised another tool.
-- Allowed uses: language review, exploratory research, bibliography, formatting references, and technical support for design tools.
-- Not allowed: AI-generated sketches, screens or prototypes; AI-written analysis, personas, evaluation results or report text.
-- Log every interaction as you go, at least once a week. Do not paste personal data about test participants.
+- **Did we use AI in this project?** No
+- **Tools used:** I did not use generative AI in this project
+  
 
 ## Final reflection
 
