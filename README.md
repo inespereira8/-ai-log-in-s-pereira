@@ -10,8 +10,8 @@ Introdução aos ambientes virtuais e interfaces Web · Mestrado em Curadoria e 
 - **GitHub username(s):** inespereira8
 - **Project title:** Visita Virtual ao Museu do Cadaval 
 - **Institution or archive whose interface we are working on:** 
-- **Link to our design file (e.g.Figma, Penpot or Canva), view access for the instructor:** https://design.penpot.app/?screen=workspace&team-id=aedf1ab4-ae6f-804f-8008-e6900004a34b&file-id=2f1be954-9d1b-812a-8008-e6901e4ee9c7&page-id=2f1be954-9d1b-812a-8008-e6901e4ee9c8
-
+- **Link to our design file (e.g.Figma, Penpot or Canva), view access for the instructor:** 
+(https://design.penpot.app/?screen=viewer&file-id=2f1be954-9d1b-812a-8008-e6901e4ee9c7&page-id=2f1be954-9d1b-812a-8008-e6901e4ee9c8&section=interactions&index=0&share-id=b7720faa-af9e-413e-aab4-84b7c1244aae)
 ## Use of AI
 
 - **Did we use AI in this project?** No
